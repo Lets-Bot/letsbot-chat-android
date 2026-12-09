@@ -79,7 +79,7 @@ mavenPublishing {
         name.set("LetsBot In-App Chat SDK")
         description.set("LetsBot in-app chat for Android: hosted chat screen, verified identity, push notifications and unread badge.")
         inceptionYear.set("2026")
-        url.set("https://letsbot.net/developers/in-app-chat")
+        url.set("https://letsbot.net/en/in-app-chat-sdk.html")
         licenses {
             license {
                 name.set("MIT License")

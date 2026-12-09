@@ -61,7 +61,7 @@ mavenPublishing {
         name.set("LetsBot In-App Chat SDK for Jetpack Compose")
         description.set("Jetpack Compose entry point (LetsBotChatScreen) for the LetsBot in-app chat SDK.")
         inceptionYear.set("2026")
-        url.set("https://letsbot.net/developers/in-app-chat")
+        url.set("https://letsbot.net/en/in-app-chat-sdk.html")
         licenses {
             license {
                 name.set("MIT License")

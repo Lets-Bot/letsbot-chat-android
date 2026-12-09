@@ -12,7 +12,7 @@ your business on WhatsApp and on your website, and every conversation lands in t
 - Push notifications through your own Firebase project, unread badge
 - Kotlin-first, Java-friendly, Jetpack Compose support · minSdk 23 · MIT
 
-Docs: <https://letsbot.net/developers/in-app-chat> · Support: <support@letsbot.net>
+Docs: <https://letsbot.net/en/in-app-chat-sdk.html> · Support: <support@letsbot.net>
 
 ## Requirements
 
